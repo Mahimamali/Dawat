@@ -1,0 +1,375 @@
+body,
+#slider,
+#sly,
+.home,
+.aboutus,
+.offer .back,
+.slide-content,
+.contact{
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100vh;
+  overflow-x: hidden;
+}
+
+#myBtn {
+  display: none;
+  position: fixed;
+  bottom: 20px;
+  right: 30px;
+  z-index: 99;
+  font-size: 18px;
+  border: none;
+  outline: none;
+  background-color: red;
+  color: white;
+  cursor: pointer;
+  padding: 15px;
+  border-radius: 4px;
+}
+
+#myBtn:hover {
+  background-color: #555;
+}
+section{
+    padding:2rem 9%;
+}
+
+section:nth-child(even){
+    background:#eee;
+}
+
+.home {
+    position: relative;
+}
+
+.header{
+      position:fixed;
+      top:0; left: 0; right:0;
+      background: none;
+      padding:1rem 7%;
+      display: flex;
+      align-items: right;
+      justify-content: space-between;
+      z-index: 1000;
+      color:white;
+      box-shadow: var(--box-shadow);
+}
+
+.header .navbar a
+{
+    font-family: 'Lato';
+    font-size: 16px;
+    border-radius: .5rem;
+    padding:.5rem 1.5rem;
+    color:white;
+    bottom: 50%; top:50%;
+    text-decoration: none;
+}
+
+.header .navbar a.active,
+.header .navbar a:hover{
+    color:red;
+}
+
+.but{
+    background-color: transparent;
+    color: #fff;
+    border: 2px solid white;
+    text-align: center;
+    text-decoration: none;
+    font-size: 14px;
+    margin: 4px 2px;
+    padding: 14px 32px;
+    cursor: pointer;
+    letter-spacing: 7px;
+    font-family: Lato;
+}
+
+.but:hover {
+    background-color: rgb(221, 40, 40);
+    color: white;
+  }
+
+.pull{
+    position:fixed;
+    top:0; left: 0; right:0;
+    background: white;
+    padding:1rem 7%;
+    display: flex;
+    align-items: right;
+    justify-content: space-between;
+    color:black;
+    z-index: 1000;
+    box-shadow: var(--box-shadow);
+} 
+
+.pull .navbar a
+{
+    font-family: 'Lato';
+    font-size: 16px;
+    bottom: 50%; top:50%;
+    border-radius: .5rem;
+    padding:.5rem 1.5rem;
+    color:black;
+    text-decoration: none;
+}
+
+.pull .navbar a.active,
+.pull .navbar a:hover{
+    color:red;
+}
+
+.slide {
+  background-size: cover;
+  background-position: top;
+  background-repeat: no-repeat;
+}
+
+.slide1 {
+  background-image: linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),url("images/promo_slide_3.jpg");
+}
+.slide2 {
+  background-image: linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),url("images/promo_slide_2.jpg");
+}
+.slide3 {
+  background-image: linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),url("images/promo_slide_1.jpg");
+}
+
+.slide-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.slide-content span {
+  font-size: 5rem;
+  color: #fff;
+}
+
+.arrow {
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  margin-top: -35px;
+  width: 0;
+  height: 0;
+  border-style: solid;
+}
+
+#arrow-left {
+  border-width: 30px 40px 30px 0;
+  border-color: transparent #fff transparent transparent;
+  left: 0;
+  margin-left: 30px;
+}
+
+#arrow-right {
+  border-width: 30px 0 30px 40px;
+  border-color: transparent transparent transparent white;
+  right: 0;
+  margin-right: 30px;
+}
+
+.about-content{
+  text-align: center;
+  padding-top: 10%;
+  width:100%;
+  height:100vh;
+}
+
+*{
+  box-sizing: border-box;
+}
+
+.column {
+  float: left;
+  width: 50%;
+  padding: 30px;
+  text-align: left;
+  font-size: 22px;
+}
+
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+#p1{
+  padding-left: 150px;
+  color: grey;
+}
+
+#p2{
+  padding-right: 150px;
+  color: grey;
+}
+
+#im{
+  background-color: #fff;
+  background-image: url("images/our story background.png");
+  background-position: bottom;
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+
+
+/* Slideshow container */
+.slideshow-container {
+  position: relative;
+  padding: .1rem;
+}
+
+.mySlides{
+  position: relative;
+  padding:1rem 7%;
+}
+
+.mySlides #promo1{
+  width: 69%;
+  height:70vh;
+}
+.mySlides #promo2{
+  width: 69%;
+  height:70vh;
+}
+.mySlides #promo3{
+  width: 69%;
+  height:70vh;
+}
+
+.offer{
+  background-size: cover;
+  background-position: top;
+  background-repeat: no-repeat;
+}
+
+.back{
+  background-image: linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),url("images/promo_slide_3.jpg");
+}
+
+#p3{
+  text-align: center;
+  color: rgb(168, 30, 30);
+  font-family: 'Dancing Script';
+  font-size: 30px;
+}
+
+.text-block {
+  position: absolute;
+  bottom: 20%;
+  right: 15%;
+  background-color: white;
+  color: black;
+  padding-left: 40px;
+  padding-right: 40px;
+  padding-top: 50px;
+  padding-bottom: 50px; 
+  font-family: 'Lato';
+}
+
+#p4{
+  font-size: 24px;
+}
+
+#p5{
+  font-size: 15px;
+  color:grey;
+}
+.butt{
+  color: orangered;
+  background-color: transparent;
+  border: 2px solid orangered;
+  text-align: center;
+  text-decoration: none;
+  font-size: 14px;
+  margin: 4px 2px;
+  padding: 14px 32px;
+  cursor: pointer;
+  letter-spacing: 7px;
+  font-family: 'Lato';
+}
+
+/* Next & previous buttons */
+.prev, .next {
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  width: auto;
+  padding: 16px;
+  margin-top: -22px;
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  transition: 0.6s ease;
+  border-radius: 0 3px 3px 0;
+  user-select: none;
+}
+
+/* Position the "next button" to the right */
+.next {
+  right: 0;
+  border-radius: 3px 0 0 3px;
+}
+
+/* On hover, add a black background color with a little bit see-through */
+.prev:hover, .next:hover {
+  background-color: rgba(0,0,0,0.8);
+}
+
+
+/* The dots/bullets/indicators */
+.dot {
+  cursor: pointer;
+  height: 15px;
+  width: 15px;
+  margin: 0 2px;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.6s ease;
+}
+
+
+/*.about{
+  background:
+        linear-gradient(-135deg, white 10px, transparent 0) 0 10px,
+        linear-gradient(135deg, white 10px, #fff 0) 0 10px;
+  background-color: transparent;
+  background-position: left bottom !important;
+  background-repeat: repeat-x !important;
+  background-size: 20px 20px;
+}*/
+
+.con{
+  background-image: linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),url("images/Footer background.png");
+  background-size: cover;
+  width: 100%;
+  height:100vh;
+  background-position: top;
+  background-repeat: no-repeat;
+}
+
+.con-con{
+  text-align: center;
+  color:white;
+}
+
+#email{
+  color:orangered;
+}
+
+
+
+
+
+
+
+
+
+
+
