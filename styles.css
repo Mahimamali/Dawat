@@ -352,11 +352,14 @@ section:nth-child(even){
   height:100vh;
   background-position: top;
   background-repeat: no-repeat;
+  padding-top: 10%;
 }
 
 .con-con{
   text-align: center;
   color:white;
+  font-size: larger;
+  font-family: 'Lato';
 }
 
 #email{
