@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dawat</title>   
+    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+    <!-- font awesome cdn link  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link href='https://fonts.googleapis.com/css?family=Dancing Script' rel='stylesheet'>
+    <link href='https://fonts.googleapis.com/css?family=PT Sans Narrow' rel='stylesheet'>
+    <link href='https://fonts.googleapis.com/css?family=Lato' rel='stylesheet'>
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+<button onclick="topFunction()" id="myBtn" title="Go to top">Top</button>
+<!-- Home section starts -->
+<section class="home" id="home1">
+<div id="arrow-left" class="arrow"></div>
+<div id="slider">
+  <div class="header" id="header">
+    <img id="logo" src="images/main_logo.png">
+    <nav class="navbar">
+        <a class="#home1" href="#home">HOME</a>
+        <a href="#aboutus1"> ABOUT US </a>
+        <a href="#offer"> OFFER </a>
+        <a href="#"> MENU </a>
+        <a href="#"> TEAM</a>
+        <a href="#"> BLOG </a>
+        <a href="#"> GALLERY </a>
+        <a href="#contact"> CONTACT </a>
+        <i class="fas fa-search" id="search-icon"></i>
+    </nav>
+  </div>
+    <div class="slide slide1">
+      <div class="slide-content">
+    <span style="font-family:'Dancing Script'; font-size: 90px">Welcome To</span>
+    <span style="font-family:'PT Sans Narrow'; font-size: 70px"><b>DAWAT</b> CAFE & RESTAURANT </span>
+    <br>
+    <button class="but" type="button" onclick="alert('reservation form')"><b>RESERVATION NOW</b></button>
+      </div>
+    </div>
+    <div class="slide slide2">
+      <div class="slide-content">
+    <span style="font-family:'Dancing Script'; font-size: 90px">Our Menus</span>
+    <span style="font-family:'PT Sans Narrow'; font-size: 70px">SEE WHAT'S <b> NEW TODAY </b></span>
+    <br>
+    <button class="but" type="button" onclick="alert('todays menu')"><b>TODAYS MENU</b></button>
+      </div>
+    </div>
+    <div class="slide slide3">
+      <div class="slide-content">
+    <span style="font-family:'Dancing Script'; font-size: 90px">Get Ready</span>
+    <span style="font-family:'PT Sans Narrow'; font-size: 70px">TO <b>JOIN</b> WITH US </span>
+    <br>
+    <button class="but" type="button" onclick="alert('book a table')"><b>BOOK A TABLE</b></button>
+      </div>
+    </div>
+<div id="arrow-right" class="arrow"></div>
+</div>
+</section>
+<!-- Home section ends -->
+
+<!-- About section starts -->
+<section class="aboutus" id="aboutus1">
+<div id="im"> 
+<div class="about-content">
+        <span style="font-family:'Dancing Script'; font-size: 90px; color:orangered;">Our Story</span> 
+        <br>
+
+<div class="row">
+  <div class="column">
+    <p id="p1" style="font-family:'PT Sans Narrow';">Since 1973, The Dawat Restaurant has been the go-to diner for residents of Binghamton, NY. 
+    Our diner serves breakfast all day, in addition to wholesome and flavorful dining options for lunch and dinner. 
+    From burgers to salads, seafood to pastas, you’ll find all kinds of hearty meals prepared fresh at The Spot Restaurant.</p>
+  </div>
+  <div class="column">
+    <p id="p2" style="font-family:'PT Sans Narrow';">The Dawat Restaurant is happy to be the venue for your next presentation, reunion, party, luncheon or banquet. 
+    With two banquet rooms, presentation screens, an LCD projector and a podium, The Spot Restaurant can transform a space into the perfect site for your gathering.
+ </p>
+  </div>
+</div>
+<div id="sign">
+        <img src="images/about_sign.png"><br><br><br><br><br><br><br>
+</div>
+</div>
+</div>
+</section>
+<!-- About section end -->
+
+<!-- Offer section starts -->
+<div class="offer back" id="offer">
+<div class="slideshow-container">
+<div id="p3"><br>
+<h1>Special Package<br>
+<img src="images/red seperator.png"></h1>
+</div>
+<div class="mySlides">
+  <img id="promo1" src="images/promo_slide_1.jpg">
+    <div class="text-block">
+    <p id="p4"> 40% off for 9" - 12" pizza - Wed,<br>Thu, Friday only<p>
+    <p id="p5">Pizza 12 inch + 1 Side Dish + 1.5L Coke Bottle Only<br>From 209,000</p>
+    <button class="butt" type="button" onclick="alert('ORDER NOW')"><b>ORDER NOW</b></button> 
+  </div>
+</div>
+
+<div class="mySlides">
+  <img id="promo2" src="images/promo_slide_2.jpg" >
+      <div class="text-block">
+    <p id="p4"> 40% off for 9" - 12" pizza - Wed,<br>Thu, Friday only<p>
+    <p id="p5">Pizza 12 inch + 1 Side Dish + 1.5L Coke Bottle Only<br>From 209,000</p>
+    <button class="butt" type="button" onclick="alert('ORDER NOW')"><b>ORDER NOW</b></button> 
+  </div>
+</div>
+
+<div class="mySlides">
+  <img id="promo3" src="images/promo_slide_3.jpg">
+      <div class="text-block">
+    <p id="p4"> 40% off for 9" - 12" pizza - Wed,<br>Thu, Friday only<p>
+    <p id="p5">Pizza 12 inch + 1 Side Dish + 1.5L Coke Bottle Only<br>From 209,000</p>
+    <button class="butt" type="button" onclick="alert('ORDER NOW')"><b>ORDER NOW</b></button> 
+  </div>
+</div>
+
+<a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+<a class="next" onclick="plusSlides(1)">&#10095;</a>
+
+</div>
+<br>
+
+<div style="text-align:center">
+  <span class="dot" onclick="currentSlide(1)"></span> 
+  <span class="dot" onclick="currentSlide(2)"></span> 
+  <span class="dot" onclick="currentSlide(3)"></span> 
+</div>
+</div>
+
+<!-- Offer section ends -->
+
+<!-- Contact section starts-->
+<section class="contact" id="contact">
+<div class="con"> 
+<div class="con-con">
+<img id="log" src="images/main_logo.png">
+<br><p> 20, floor, Queenslad Victoria Building, 60 California Street, California, USA</p>
+<p id="email">hello@gmail.com<br>+88 000 0000 1111</p>
+</div>
+</div>
+</section>
+<!-- Contact section ends-->
+
+
+</body>
+<script src="script.js"></script>
+<script>
+var mybutton = document.getElementById("myBtn");
+window.onscroll = function() {myFunction()};
+
+function myFunction() {
+  if (document.body.scrollTop > 60 || document.documentElement.scrollTop > 60) {
+    document.getElementById("header").className = "pull";
+    document.getElementById("logo").src = "images/main_logo_black.png";
+    mybutton.style.display = "block";
+  } else {
+    document.getElementById("header").className = "header";
+    document.getElementById("logo").src = "images/main_logo.png";
+    mybutton.style.display = "none";
+  }
+}
+  function topFunction() {
+  document.body.scrollTop = 0;
+  document.documentElement.scrollTop = 0;
+}
+</script>
+</html>
